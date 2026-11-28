@@ -1,0 +1,17 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "create:depot"
+    },
+    {
+      "item": "create:basin"
+    }
+  ],
+  "results": [
+    {
+      "id": "hasbasinoutputfaucetdepot:has_basin_output_faucet_depot"
+    }
+  ],
+  "keep_held_item": true
+}

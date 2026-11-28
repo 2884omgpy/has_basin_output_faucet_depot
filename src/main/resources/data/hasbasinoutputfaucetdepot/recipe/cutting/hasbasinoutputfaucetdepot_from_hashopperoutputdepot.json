@@ -1,0 +1,15 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "hasbasinoutputfaucetdepot:has_hopper_output_depot"
+    }
+  ],
+  "processing_time": 20,
+  "results": [
+    {
+      "count": 1,
+      "id": "hasbasinoutputfaucetdepot:has_basin_output_faucet_depot"
+    }
+  ]
+}
